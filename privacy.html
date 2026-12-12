@@ -97,19 +97,19 @@ Apple が処理します。</p>
 <li>不正利用の防止、障害対応、サービスの改善</li>
 </ul>
 <p>広告配信や第三者への販売には使いません。</p>
-<h2 id="aiへの情報の送信">3. AIへの情報の送信</h2>
-<p>AIコーチの機能では、利用者が同意した場合に限り、以下の情報を
-Anthropic, PBC（米国）が提供する AI（Claude）に送信します。</p>
+<h2 id="aiへの情報の送信">3. 第三者のAIサービス（Anthropic）への情報の送信</h2>
+<p>本アプリのAI機能（AIコーチへの相談、食事の文章・写真の読み取り、毎朝のメッセージ、週のふりかえりのコメント）は、第三者である
+<strong>Anthropic, PBC（米国）</strong>が提供するAI「Claude」を使っています。</p>
 <ul>
-<li>相談内容と、直近の会話</li>
-<li>助言に必要な要約（目標、体重、体脂肪率、平均の睡眠時間・歩数、最近の筋トレ・食事の記録）</li>
-<li>食事の文章や写真を読み取る機能を使ったときの、その文章・写真</li>
+<li><strong>送信の前に同意をいただきます。</strong>AI機能を初めて使う前に、アプリ内で「送る情報」「送り先」「使い道」を示した同意画面を表示し、「同意する」を選んだ場合に限り送信します。同意しない場合、AIには一切送信しません（AI機能は使えませんが、記録・プラン・カロリー計算などは使えます）。</li>
+<li><strong>送る情報：</strong>AIコーチへの相談の文章と直近の会話／助言に必要な記録の要約（目標、年齢・性別・身長、体重・体脂肪率、平均の睡眠時間と歩数〔「ヘルスケア」から読み込んだものを含む〕、最近のトレーニングと食事の記録）／食事の読み取りを使ったときの、その文章・写真。</li>
+<li><strong>送らない情報：</strong>氏名、メールアドレス、電話番号、位置情報、端末の連絡先・写真ライブラリ全体。利用者ごとのアプリ内の識別子は当方のサーバー内でだけ使い、Anthropic には送りません。</li>
+<li><strong>使い道：</strong>その利用者への助言文や食事の見積もりを作ることだけ。広告・マーケティング・販売には使いません。</li>
+<li><strong>送り方：</strong>アプリから直接ではなく、当方のサーバー（Google Cloud／Firebase、東京リージョン）を経由し、暗号化した通信（TLS）で送ります。</li>
+<li><strong>同等の保護：</strong>Anthropic とは同社の商用利用規約（Commercial Terms of Service）とデータ処理に関する定め（Data Processing Addendum）にもとづいて契約しており、同社は API 経由で受け取ったデータを AI の学習に使わず、限られた期間だけ保持した後に削除し、本ポリシーと同等以上の安全管理を行うこととされています（<a href="https://www.anthropic.com/legal/privacy">Anthropic のプライバシーポリシー</a>、<a href="https://www.anthropic.com/legal/commercial-terms">商用利用規約</a>）。</li>
+<li><strong>同意の取り消し：</strong>アプリの「マイページ」＞「AIコーチへのデータ送信」をオフにすると、それ以降は送信しません。</li>
 </ul>
-<p>送信は当方のサーバーを経由し、利用者を特定できる氏名や連絡先は含みません。Anthropic
-は API 経由のデータを同社の AI の学習に使わないとしています（<a
-href="https://www.anthropic.com/legal/privacy">Anthropic
-のプライバシーポリシー</a>）。同意しない場合、AIコーチの機能は使えませんが、記録など他の機能は使えます。同意は
-アプリの「設定」からいつでも取り消せます。</p>
+<p><em>English summary: With the user's prior consent obtained in the app, Karapal sends the user's coaching questions, a summary of their fitness, meal, sleep and step records (including data read from Apple Health), and meal text/photos they choose to analyze, to Anthropic, PBC (Claude API), via our server, solely to generate advice for that user. Names, email addresses, phone numbers, location and app user IDs are not sent. Anthropic does not use API data for model training and protects it under its Commercial Terms and Data Processing Addendum, providing protection equal to or greater than this policy. Users who decline can still use all non-AI features, and can withdraw consent at any time in My Page.</em></p>
 <h2 id="ヘルスケアhealthkitの情報">4.
 「ヘルスケア」（HealthKit）の情報</h2>
 <p>体重、体脂肪率、歩数、睡眠を読み込み、本アプリで入力した体重と睡眠を書き込みます。許可は
@@ -168,7 +168,8 @@ iPhone の設定から行ってください。</p>
 <h2 id="改定">10. 改定</h2>
 <p>内容を変更するときは、本ページまたはアプリ内でお知らせします。重要な変更では、あらためて同意をお願いすることがあります。</p>
 <p>制定日：2026年10月31日<br>
-最終改定日：2026年11月26日（食事の写真の読み取りと、助言を調整するための記録を追記）<br>
+最終改定日：2026年12月13日（第三者のAIサービスへの送信について、送る情報・送り先・同意・保護の内容をくわしく記載）<br>
+前々回改定日：2026年11月26日（食事の写真の読み取りと、助言を調整するための記録を追記）<br>
 前回改定日：2026年11月7日（睡眠の手入力とヘルスケアへの書き込みを追記）</p>
 </body>
 </html>
